@@ -31,7 +31,7 @@
     "docs:preview": "vitepress preview website"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
     "chokidar": "^5.0.0",
     "cytoscape": "^3.34.0",
     "cytoscape-fcose": "^2.2.0",
