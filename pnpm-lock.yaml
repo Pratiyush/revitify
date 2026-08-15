@@ -89,8 +89,8 @@ importers:
         specifier: ^0.24.0
         version: 0.24.0
       web-tree-sitter:
-        specifier: ^0.26.9
-        version: 0.26.9
+        specifier: ^0.26.12
+        version: 0.26.12
 
 packages:
 
@@ -2325,8 +2325,8 @@ packages:
     engines: {node: ^20.12||^22.13||>=24.0}
     hasBin: true
 
-  web-tree-sitter@0.26.9:
-    resolution: {integrity: sha512-YJwSHANl6XFgeEjB8nitgj0qZYt5gkIesJ4w2srS2wcLB4GUa4xcOkM0YaMsU6WNR53YVIkDSY7Ej4pf3IXtCA==}
+  web-tree-sitter@0.26.12:
+    resolution: {integrity: sha512-fvqTNZQBGUgUgfP0mHw+iHf9Yf6bRQrp0A3pSf2v/hSKxkT1beCoIWoLVmlPL7O6dmySfSb/t1aJoJvrgTRStw==}
 
   which@2.0.2:
     resolution: {integrity: sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA==}
@@ -4402,7 +4402,7 @@ snapshots:
 
   watskeburt@5.0.3: {}
 
-  web-tree-sitter@0.26.9:
+  web-tree-sitter@0.26.12:
     optional: true
 
   which@2.0.2:
